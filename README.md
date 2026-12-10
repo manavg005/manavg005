@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Manav Gupta</h1>
-<h3 align="center">Software Engineer specializing in Flutter & Mobile Architecture 🇮🇳</h3>
+<h3 align="center">Product engineer: I build the app and make the product calls behind it</h3>
 
 <p align="center">
-  <em>Building scalable mobile solutions at Grarri | Architecting dual-sided marketplace platforms</em>
+  <em>Flutter, FastAPI and AI · Software Engineer at Grarri · Hyderabad, India 🇮🇳</em>
 </p>
 
 <p align="center">
@@ -15,9 +15,10 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently working as **Software Developer at Grarri Pvt Ltd**, architecting PropTech solutions
-- 📱 Passionate about **Flutter**, **BLoC Architecture**, and building cross-platform mobile experiences
-- 🌱 Learning **Backend Development** with Node.js to become a full-stack developer
+- 🔭 **Software Engineer at Grarri Pvt Ltd**, where I own the product and tech architecture for the company's main real estate app
+- 🏠 Built **BuySFT** there: two Flutter apps, one for home buyers and one for builders
+- 🧱 I also build my own products end to end, like **Sanatana** and **Strong Fist**
+- 🤖 Flutter on the front, FastAPI and Postgres behind it, and AI where it actually helps
 - ✍️ I write technical blogs on [Medium](https://medium.com/@manavguptamg1990) about Flutter development
 - 📫 Reach me at **manav_guptaa@outlook.com**
 
@@ -27,15 +28,14 @@
 
 ```dart
 class CurrentFocus {
-  final role = "Software Developer @ Grarri";
-  final domain = "PropTech";
-  final stack = ["Flutter", "Dart", "BLoC", "Firebase"];
-  
-  List<String> achievements = [
-    "Architected B2B & B2C platforms with 95% code reusability",
-    "Built Journey system with intelligent property discovery",
-    "Reduced builder onboarding complexity by 70%",
-    "Serving 500+ properties through mobile applications"
+  final role = "Software Engineer @ Grarri";
+  final approach = "I build the app and make the product calls behind it";
+  final stack = ["Flutter", "Dart", "Bloc", "Riverpod", "Firebase", "FastAPI", "PostgreSQL", "Gemini"];
+
+  List<String> shipping = [
+    "BuySFT: home buying planner for Hyderabad, buyer and builder apps",
+    "Sanatana: daily Gita and Ramayana wisdom app",
+    "Strong Fist: offline-first gym workout tracker",
   ];
 }
 ```
@@ -50,10 +50,12 @@ class CurrentFocus {
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </p>
 
-**Mobile Development:** Flutter, BLoC, Provider, Hive, SQLite, ObjectBox  
+**Mobile Development:** Flutter, Bloc, Riverpod, Provider, Hive, SQLite, ObjectBox  
+**Backend & AI:** FastAPI, PostgreSQL, pgvector, Supabase, Gemini  
 **Third Party:** Firebase, Twilio, Jitsi Meet, Intercom, Google Maps SDK  
 **Tools:** VS Code, Android Studio, Xcode, Postman, SonarQube  
 **Cloud:** AWS, Azure, Firebase
@@ -74,13 +76,21 @@ class CurrentFocus {
 
 ## 🏆 Featured Projects
 
+### BuySFT
+Home buying planner for Hyderabad. Two Flutter apps at Grarri: one helps buyers plan a budget and choose a home, the other lets builders run their projects, leads and offers.  
+**Tech:** Flutter, Bloc, Firebase
+
+### Sanatana: The Eternal Living
+Daily Gita and Ramayana wisdom app: timeless shlokas with clear explanations, soothing background music and multilingual support.  
+**Tech:** Flutter, Gemini AI, FastAPI, PostgreSQL, pgvector
+
+### Strong Fist
+Offline-first gym workout tracker for members of Strong Fist Health Center to log sets, follow templates and see their progress.  
+**Tech:** Flutter, Supabase, SQLite, Riverpod
+
 ### SimpSocial GoCRM
 AI-powered cross-platform CRM for automotive dealerships with real-time lead management and bilingual conversational AI.  
 **Tech:** Flutter, Firebase, Twilio, JitsiMeet
-
-### BuySft PropTech Platform
-Dual-sided marketplace with intelligent property discovery, journey tracking, and builder CRM serving 500+ properties.  
-**Tech:** Flutter, BLoC, REST APIs
 
 <br />
 
@@ -88,7 +98,7 @@ Dual-sided marketplace with intelligent property discovery, journey tracking, an
 
 | Period | Role | Company |
 |--------|------|---------|
-| Nov 2024 - Present | Software Developer | Grarri Pvt Ltd |
+| Nov 2024 - Present | Software Engineer | Grarri Pvt Ltd |
 | Jun 2023 - Oct 2024 | Software Developer | Appventurez Mobitech |
 | Dec 2022 - Jun 2023 | Software Developer Intern | JaKeGA, JKIT |
 | Apr 2021 - Dec 2021 | Software Developer Intern | Devsnest |
