@@ -15,8 +15,8 @@
 
 ## 🚀 About Me
 
-- 🔭 **Software Engineer at Grarri Pvt Ltd**, where I own the product and tech architecture for the company's main real estate app
-- 🏠 Built **BuySFT** there: two Flutter apps, one for home buyers and one for builders
+- 🔭 **Software Engineer at Grarri Pvt Ltd**, where I own the product and mobile architecture of the company's flagship proptech platform
+- 📱 Three years shipping production Flutter apps in proptech, healthtech, automotive CRM and sportstech
 - 🧱 I also build my own products end to end, like **Sanatana** and **Strong Fist**
 - 🤖 Flutter on the front, FastAPI and Postgres behind it, and AI where it actually helps
 - ✍️ I write technical blogs on [Medium](https://medium.com/@manavguptamg1990) about Flutter development
